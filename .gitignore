@@ -44,3 +44,26 @@ desktop.ini
 /target/
 /dist/
 /memreduct.ini
+# Local notes and test evidence
+*.md
+!/README.md
+!/README.ru.md
+!/.github/ISSUE_TEMPLATE/*.md
+/rust/
+
+# Upstream C project kept locally
+/.gitmodules
+/build.bat
+/build_locale.bat
+/build_vc.bat
+/memreduct.sln
+/memreduct.vcxproj
+/memreduct.vcxproj.filters
+/memreduct.vcxproj.user
+/src/app.h
+/src/main.c
+/src/main.h
+/src/resource.h
+/src/resource.rc
+/src/res/100.ico
+/src/res/manifest.xml

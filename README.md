@@ -48,7 +48,7 @@ In two standard runs, page combining alone took **1,288 and 1,238 ms**. Quick cl
 
 All 18 operations succeeded. The longest of 273 window-message round trips was **4.19 ms**. Private memory after the series was **2.25 MiB** for Rust and **3.98 MiB** for the installed original. The Rust working set was larger (3.62 vs 0.84 MiB). The optimized GNU executable shrank from 1,063,725 to 629,760 bytes across Rust builds. The original executable was 396,288 bytes.
 
-These are [local pre-release measurements](rust/ADMIN_TEST_RU.md) on one machine with changing cache state. The original was idle, the workloads differed, and the published build uses MSVC. No direct speed comparison with the original was performed. [Raw timings](rust/evidence/admin-cleanup.txt).
+These are local pre-release measurements on one machine with changing cache state. The original was idle, the workloads differed, and the published build uses MSVC. No direct speed comparison with the original was performed.
 
 <a id="screens"></a>
 
@@ -82,7 +82,7 @@ cargo test --locked --all-targets
 cargo build --locked --release
 ```
 
-See [build instructions](BUILD_RUST.md) for the Windows toolchain and packaging steps. [Report an issue](https://github.com/hikiasi/memreduct-rust/issues/new/choose) with your Windows version, app version and selected regions.
+Use stable Rust MSVC x64, Visual Studio C++ Build Tools and the Windows SDK. To package the build, install 7-Zip and Inno Setup 6 and run `./scripts/package.ps1` in PowerShell 7. [Report an issue](https://github.com/hikiasi/memreduct-rust/issues/new/choose) with your Windows version, app version and selected regions.
 
 ## Credits and license
 
