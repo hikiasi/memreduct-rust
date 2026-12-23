@@ -1,0 +1,31 @@
+English|Ask for administrator rights at startup|Cleanup failed|No Rust release channel configured|Open the release page?|Quick cleanup
+Русский|Запрашивать права администратора при запуске|Очистка не выполнена|Для этой сборки ещё не настроен канал обновлений Rust|Открыть страницу новой версии?|Быстрая очистка
+العربية|طلب صلاحيات المسؤول عند البدء|فشل التنظيف|لم يتم تحديد قناة تحديث Rust|فتح صفحة الإصدار؟|تنظيف سريع
+Български|Изисквай администраторски права при старт|Грешка при почистване|Няма канал за обновяване на Rust|Отваряне на страницата на версията?|Бързо почистване
+Català|Demana permisos d’administrador en iniciar|Error de neteja|No hi ha cap canal de Rust configurat|Vols obrir la pàgina de la versió?|Neteja ràpida
+中文（简体）|启动时请求管理员权限|清理失败|尚未配置 Rust 更新通道|打开新版本页面？|快速清理
+中文（繁體）|啟動時要求系統管理員權限|清理失敗|尚未設定 Rust 更新頻道|開啟版本頁面？|快速清理
+Čeština|Při spuštění požádat o oprávnění správce|Čištění selhalo|Kanál aktualizací Rust není nastaven|Otevřít stránku vydání?|Rychlé čištění
+Nederlands|Bij opstarten om beheerdersrechten vragen|Opschonen mislukt|Geen updatekanaal voor Rust ingesteld|Versiepagina openen?|Snel opschonen
+Français|Demander les droits administrateur au démarrage|Échec du nettoyage|Aucun canal de mise à jour Rust configuré|Ouvrir la page de la version ?|Nettoyage rapide
+Deutsch|Beim Start Administratorrechte anfordern|Bereinigung fehlgeschlagen|Kein Rust-Updatekanal eingerichtet|Versionsseite öffnen?|Schnellbereinigung
+עברית|בקש הרשאות מנהל בהפעלה|הניקוי נכשל|לא הוגדר ערוץ עדכוני Rust|לפתוח את דף הגרסה?|ניקוי מהיר
+Magyar|Rendszergazdai jog kérése indításkor|A tisztítás sikertelen|Nincs Rust-frissítési csatorna|Megnyitja a kiadás oldalát?|Gyors tisztítás
+Bahasa Indonesia|Minta hak administrator saat mulai|Pembersihan gagal|Saluran pembaruan Rust belum diatur|Buka halaman rilis?|Pembersihan cepat
+Italiano|Richiedi privilegi di amministratore all’avvio|Pulizia non riuscita|Canale di aggiornamento Rust non configurato|Aprire la pagina della versione?|Pulizia rapida
+日本語|起動時に管理者権限を要求する|解放に失敗しました|Rust の更新先が未設定です|リリースページを開きますか？|クイック解放
+Қазақша|Іске қосылғанда әкімші құқығын сұрау|Тазалау орындалмады|Rust жаңарту арнасы орнатылмаған|Нұсқа бетін ашу керек пе?|Жылдам тазалау
+한국어|시작할 때 관리자 권한 요청|정리 실패|Rust 업데이트 채널이 설정되지 않았습니다|릴리스 페이지를 여시겠습니까?|빠른 정리
+فارسی|درخواست دسترسی مدیر هنگام آغاز|پاک‌سازی ناموفق بود|کانال به‌روزرسانی Rust تنظیم نشده است|صفحهٔ انتشار باز شود؟|پاک‌سازی سریع
+Polski|Poproś o uprawnienia administratora przy starcie|Czyszczenie nie powiodło się|Brak kanału aktualizacji Rust|Otworzyć stronę wydania?|Szybkie czyszczenie
+Português do Brasil|Solicitar privilégios de administrador ao iniciar|Falha na limpeza|Canal de atualização Rust não definido|Abrir página da versão?|Limpeza rápida
+Português|Pedir permissões de administrador ao iniciar|Falha na limpeza|Canal de atualização Rust não definido|Abrir página da versão?|Limpeza rápida
+Română|Solicită drepturi de administrator la pornire|Curățarea a eșuat|Canalul de actualizare Rust nu este configurat|Deschideți pagina versiunii?|Curățare rapidă
+Српски (ћирилица)|Тражи администраторска права при покретању|Чишћење није успело|Канал ажурирања Rust није подешен|Отворити страницу издања?|Брзо чишћење
+Srpski (latinica)|Traži administratorska prava pri pokretanju|Čišćenje nije uspelo|Kanal ažuriranja za Rust nije podešen|Otvoriti stranicu izdanja?|Brzo čišćenje
+Slovenčina|Pri spustení požiadať o práva správcu|Čistenie zlyhalo|Aktualizačný kanál Rust nie je nastavený|Otvoriť stránku vydania?|Rýchle čistenie
+Español|Solicitar permisos de administrador al iniciar|Error de limpieza|No se configuró el canal de actualizaciones de Rust|¿Abrir la página de la versión?|Limpieza rápida
+Svenska|Begär administratörsrättigheter vid start|Rensningen misslyckades|Ingen uppdateringskanal för Rust har angetts|Öppna versionssidan?|Snabbrensning
+Türkçe|Başlangıçta yönetici izni iste|Temizleme başarısız|Rust güncelleme kanalı ayarlanmadı|Sürüm sayfası açılsın mı?|Hızlı temizleme
+Українська|Запитувати права адміністратора під час запуску|Очищення не виконано|Канал оновлень Rust не налаштовано|Відкрити сторінку випуску?|Швидке очищення
+Tiếng Việt|Yêu cầu quyền quản trị khi khởi động|Dọn bộ nhớ thất bại|Chưa đặt kênh cập nhật Rust|Mở trang phát hành?|Dọn nhanh

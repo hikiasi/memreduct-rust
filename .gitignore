@@ -39,3 +39,8 @@ desktop.ini
 *.tlog
 
 *PVS-Studio*
+
+# Rust build output and local test profiles
+/target/
+/dist/
+/memreduct.ini
