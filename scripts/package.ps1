@@ -37,8 +37,9 @@ if ($env:GITHUB_ACTIONS -eq 'true') {
     $proc = Start-Process "$install\unins000.exe" -WindowStyle Hidden -ArgumentList $flags -Wait -PassThru
     if ($proc.ExitCode -or (Test-Path "$install\memreduct.exe")) {throw 'Uninstall failed'}
 }
-    Get-FileHash ,$pdb,"$output/$base-setup.exe" | Format-List
+    Get-FileHash $exe,$pdb,"$output/$base-setup.exe" | Format-List
 } finally {
     Pop-Location
 }
+
 
